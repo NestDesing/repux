@@ -1,0 +1,17 @@
+title=XuperTV
+subtitle=Compilación v1.9 · Edición NestDesing.dev
+major_version=2
+minor_version=0
+build_version=49
+copyright=NestDesing.dev
+
+mm_icon_focus_hd=pkg:/images/icon_focus_hd.png
+mm_icon_side_hd=pkg:/images/icon_side_hd.png
+splash_screen_hd=pkg:/images/splash_hd.png
+splash_screen_fhd=pkg:/images/splash_fhd.png
+splash_color=#040816
+splash_min_time=1200
+
+ui_resolutions=fhd
+rsg_version=1.2
+bs_const=CONST_DEBUG=false
