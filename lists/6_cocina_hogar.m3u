@@ -1,0 +1,29 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="DiscoveryHomeHealthLatinAmerica.mx" tvg-name="Discovery Home & Health Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Discovery_H%26H_Logo_2022.webp/960px-Discovery_H%26H_Logo_2022.webp.png" tvg-country="MX" tvg-language="spa" group-title="Lifestyle",Discovery Home & Health Latin America
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/39.m3u8
+#EXTINF:-1 tvg-id="FIBERLINKFOODNETWORKHD" tvg-name="FIBERLINK - FOOD NETWORK HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png" tvg-country="MX" tvg-language="spa" group-title="",FIBERLINK - FOOD NETWORK HD
+http://181.225.190.242:8000/play/a01t
+#EXTINF:-1 tvg-id="FIBERLINKHGTVHD" tvg-name="FIBERLINK - HGTV HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/HGTV_US_Logo_2015.svg/960px-HGTV_US_Logo_2015.svg.png" tvg-country="MX" tvg-language="spa" group-title="",FIBERLINK - HGTV HD
+http://181.225.190.242:8000/play/a020
+#EXTINF:-1 tvg-id="FIBERLINKHOGARTVHD" tvg-name="FIBERLINK - HOGARTV HD" tvg-logo="https://i.imgur.com/zqovMhf.png" tvg-country="MX" tvg-language="spa" group-title="",FIBERLINK - HOGARTV HD
+http://181.225.190.242:8000/play/a024
+#EXTINF:-1 tvg-id="FIBERLINKTLCHD" tvg-name="FIBERLINK - TLC HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png" tvg-country="MX" tvg-language="spa" group-title="",FIBERLINK - TLC HD
+http://181.225.190.242:8000/play/a03e
+#EXTINF:-1 tvg-id="FoodNetwork" tvg-name="Food Network" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png" tvg-country="MX" tvg-language="spa" group-title="",Food Network
+http://181.225.96.99:8000/play/a05y/index.m3u8
+#EXTINF:-1 tvg-id="FoodNetworkLatinAmerica.us" tvg-name="Food Network Latin America (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png" tvg-country="MX" tvg-language="spa" group-title="Cooking",Food Network Latin America (1080p)
+http://168.196.127.137:6001/play/a09v/index.m3u8
+#EXTINF:-1 tvg-id="HGTVLatinAmerica.us" tvg-name="HGTV Latin America (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/HGTV_US_Logo_2015.svg/960px-HGTV_US_Logo_2015.svg.png" tvg-country="MX" tvg-language="spa" group-title="Lifestyle",HGTV Latin America (1080p)
+http://38.87.224.19:2220/play/a01p/index.m3u8
+#EXTINF:-1 tvg-id="HogarTV.co" tvg-name="Hogar TV (1080p)" tvg-logo="https://i.imgur.com/zqovMhf.png" tvg-country="MX" tvg-language="spa" group-title="Lifestyle",Hogar TV (1080p)
+http://181.78.211.244:8005/play/a06w/index.m3u8
+#EXTINF:-1 tvg-id="HomeHealthHD" tvg-name="Home & Health HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Discovery_H%26H_Logo_2022.webp/960px-Discovery_H%26H_Logo_2022.webp.png" tvg-country="MX" tvg-language="spa" group-title="",Home & Health HD
+http://45.5.118.139:8000/play/a0hw/index.m3u8
+#EXTINF:-1 tvg-id="PlutoTVEstilodeVida.us" tvg-name="Pluto TV Estilo de Vida" tvg-logo="https://images.pluto.tv/channels/5dcde0657444a40009cd2422/colorLogoPNG_1778796418782.png" tvg-country="MX" tvg-language="spa" group-title="Lifestyle",Pluto TV Estilo de Vida
+https://jmp2.uk/plu-5dcde0657444a40009cd2422.m3u8
+#EXTINF:-1 tvg-id="RadioHogar.pa" tvg-name="Radio Hogar (720p)" tvg-logo="https://i.imgur.com/P4A1Zwl.jpg" tvg-country="MX" tvg-language="spa" group-title="Religious",Radio Hogar (720p)
+https://www.streaming507.net:19360/videoradiohogar/videoradiohogar.m3u8
+#EXTINF:-1 tvg-id="SaborTV.cl" tvg-name="Sabor TV (720p)" tvg-logo="https://cdn.m3u.cl/logo/416_Sabor_TV.png" tvg-country="MX" tvg-language="spa" group-title="Music",Sabor TV (720p)
+https://v1.tustreaming.cl/sabortv/index.m3u8
+#EXTINF:-1 tvg-id="TLCLatinAmerica.us" tvg-name="TLC Latin America (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png" tvg-country="MX" tvg-language="spa" group-title="Lifestyle",TLC Latin America (720p)
+http://79.127.238.228:14433

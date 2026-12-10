@@ -1,0 +1,97 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="TUDN.mx" tvg-name="TUDN (1080p)" tvg-logo="https://i.imgur.com/oT5CAvd.png" tvg-country="MX" tvg-language="spa" group-title="Undefined",TUDN (1080p)
+https://streaming.alwaysdata.net/tudn.php
+#EXTINF:-1 tvg-id="TUDN.us" tvg-name="TUDN (1080p)" tvg-logo="https://i.imgur.com/oT5CAvd.png" tvg-country="MX" tvg-language="spa" group-title="Undefined",TUDN (1080p)
+https://streaming-live-fcdn.api.prd.univisionnow.com/tudn/tudn.isml/hls/tudn.m3u8
+#EXTINF:-1 tvg-id="TUDNMX" tvg-name="TUDN MX" tvg-logo="https://i.imgur.com/8UqZ8wY.png" tvg-country="MX" tvg-language="spa" group-title="",TUDN MX
+http://45.5.118.139:8000/play/a05p/index.m3u8
+#EXTINF:-1 tvg-id="AS3SportTV.ve" tvg-name="AS3 Sport TV (1080p)" tvg-logo="https://i.ibb.co/bRmGbsyV/A3-SPORTTV.jpg" tvg-country="MX" tvg-language="spa" group-title="Sports",AS3 Sport TV (1080p)
+https://streamtv.as3sport.online:3394/hybrid/play.m3u8
+#EXTINF:-1 tvg-id="AztecaDeportes" tvg-name="Azteca Deportes" tvg-logo="https://i.imgur.com/9YkZ8vQ.png" tvg-country="MX" tvg-language="spa" group-title="",Azteca Deportes
+http://45.5.118.139:8000/play/a07y/index.m3u8
+#EXTINF:-1 tvg-id="FOXSPORTSPREMIUM" tvg-name="FOX SPORTS PREMIUM" tvg-logo="https://i.imgur.com/2FvH8sT.png" tvg-country="MX" tvg-language="spa" group-title="",FOX SPORTS PREMIUM
+http://45.5.118.139:8000/play/a06z/index.m3u8
+#EXTINF:-1 tvg-id="beINSPORTSXTRAenEspanol.us" tvg-name="beIN SPORTS XTRA en Espanol (1080p)" tvg-logo="https://i.imgur.com/V562tpO.png" tvg-country="MX" tvg-language="spa" group-title="Sports",beIN SPORTS XTRA en Espanol (1080p)
+https://bein-esp-xumo.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="FOXCentral.mx" tvg-name="FOX-CENTRAL" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-country="MX" tvg-language="spa" group-title="Sports",FOX-CENTRAL
+http://181.78.106.127:5000/play/a009/index.m3u8
+#EXTINF:-1 tvg-id="CanalShowsport.ar" tvg-name="Canal Showsport (720p)" tvg-logo="https://i.imgur.com/0L9tW3Z.png" tvg-country="MX" tvg-language="spa" group-title="Sports",Canal Showsport (720p)
+https://livestream.lumpentv.com.ar/hls/lumpen.m3u8
+#EXTINF:-1 tvg-id="ClaroSports.mx" tvg-name="Claro Sports (1080p)" tvg-logo="https://i.imgur.com/n0kd17r.png" tvg-country="MX" tvg-language="spa" group-title="Sports",Claro Sports (1080p)
+http://45.171.64.30:6060/play/a00w/index.m3u8
+#EXTINF:-1 tvg-id="ClaroSports1HD" tvg-name="Claro Sports 1 HD" tvg-logo="https://i.imgur.com/3KxP7mR.png" tvg-country="MX" tvg-language="spa" group-title="",Claro Sports 1 HD
+http://45.5.118.139:8000/play/a07l/index.m3u8
+#EXTINF:-1 tvg-id="ClaroSports2HD" tvg-name="Claro Sports 2 HD" tvg-logo="https://i.imgur.com/3KxP7mR.png" tvg-country="MX" tvg-language="spa" group-title="",Claro Sports 2 HD
+http://45.5.118.139:8000/play/a07m/index.m3u8
+#EXTINF:-1 tvg-id="DeportesTVCHND" tvg-name="Deportes TVC - HND" tvg-country="MX" tvg-language="spa" group-title="General",Deportes TVC - HND
+http://45.5.118.139:8000/play/a088/index.m3u8
+#EXTINF:-1 tvg-id="DSports.us" tvg-name="DSports" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/DirecTV_Sports_Latin_America_%282018%29.png/960px-DirecTV_Sports_Latin_America_%282018%29.png" tvg-country="MX" tvg-language="spa" group-title="Sports",DSports
+http://45.186.254.75:8000/play/a0en/index.m3u8
+#EXTINF:-1 tvg-id="eSportsMaxTV.ve" tvg-name="eSports Max TV (1080p)" tvg-logo="https://i.imgur.com/OprRgQN.png" tvg-country="MX" tvg-language="spa" group-title="Animation",eSports Max TV (1080p)
+https://cdnlive.klicgo.net/esportsmax/live/playlist_dvr.m3u8
+#EXTINF:-1 tvg-id="F10HD.bo" tvg-name="F10 HD (720p)" tvg-logo="https://i.imgur.com/OEsT0KN.png" tvg-country="MX" tvg-language="spa" group-title="General",F10 HD (720p)
+https://tv2.bitstreaming.net:3235/multi_live/play.m3u8
+#EXTINF:-1 tvg-id="FIBERLINKAZTECADEPORTESHD" tvg-name="FIBERLINK - AZTECA DEPORTES HD" tvg-logo="https://i.imgur.com/9YkZ8vQ.png" tvg-country="MX" tvg-language="spa" group-title="",FIBERLINK - AZTECA DEPORTES HD
+http://181.225.190.242:8000/play/a009
+#EXTINF:-1 tvg-id="FIBERLINKWINSPORTSHD" tvg-name="FIBERLINK - WINSPORTS HD" tvg-logo="https://i.imgur.com/5WnB4kL.png" tvg-country="MX" tvg-language="spa" group-title="",FIBERLINK - WINSPORTS HD
+http://181.225.190.242:8000/play/a03r
+#EXTINF:-1 tvg-id="FoxDeportes.us" tvg-name="Fox Deportes (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/FOX_Deportes_logo.png/960px-FOX_Deportes_logo.png" tvg-country="MX" tvg-language="spa" group-title="Sports",Fox Deportes (720p)
+https://live-manifest.production-public.tubi.io/live/d906efca-1302-4e29-b0d9-9a1d7a305d69/playlist.m3u8
+#EXTINF:-1 tvg-id="FoxSports.ar" tvg-name="Fox Sports" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/FOX_Sports_logo.svg/960px-FOX_Sports_logo.svg.png" tvg-country="MX" tvg-language="spa" group-title="Sports",Fox Sports
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1552.m3u8
+#EXTINF:-1 tvg-id="FuboSportsNetwork.us" tvg-name="Fubo Sports Network (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Fubo_Sports_Network_2023_Logo.webp/960px-Fubo_Sports_Network_2023_Logo.webp.png" tvg-country="MX" tvg-language="spa" group-title="Sports",Fubo Sports Network (1080p)
+http://107.167.16.138/fubosportsnetwork/index.m3u8?token=test
+#EXTINF:-1 tvg-id="FUTV.cr" tvg-name="FUTV (1080p)" tvg-logo="https://premium.futvcr.com/assets/img/logo-premium.png" tvg-country="MX" tvg-language="spa" group-title="Sports",FUTV (1080p)
+http://45.228.234.9:8000/play/a06o/index.m3u8
+#EXTINF:-1 tvg-id="ITVDeportes.mx" tvg-name="ITV Deportes (720p)" tvg-logo="https://iili.io/J1kV1Bn.png" tvg-country="MX" tvg-language="spa" group-title="Entertainment",ITV Deportes (720p)
+https://jmp2.uk/plu-63f7e3f9dff38e00082a57af.m3u8
+#EXTINF:-1 tvg-id="ITVDeportes720p" tvg-name="ITV Deportes (720p)" tvg-logo="https://iili.io/J1kV1Bn.png" tvg-country="MX" tvg-language="spa" group-title="",ITV Deportes (720p)
+https://thm-it-roku.otteravision.com/thm/it/it.m3u8
+#EXTINF:-1 tvg-id="PlutoTVDeportes.us" tvg-name="Pluto TV Deportes" tvg-logo="https://images.pluto.tv/channels/5dcde07af1c85b0009b18651/colorLogoPNG_1766080575034.png" tvg-country="MX" tvg-language="spa" group-title="Sports",Pluto TV Deportes
+https://jmp2.uk/plu-5dcde07af1c85b0009b18651.m3u8
+#EXTINF:-1 tvg-id="PlutoTVESports.us" tvg-name="Pluto TV E-Sports" tvg-logo="https://images.pluto.tv/channels/5ff3934600d4c7000733ff49/colorLogoPNG.png" tvg-country="MX" tvg-language="spa" group-title="Sports",Pluto TV E-Sports
+https://jmp2.uk/plu-5ff3934600d4c7000733ff49.m3u8
+#EXTINF:-1 tvg-id="SkySports1.mx" tvg-name="Sky Sports 1 (1080p)" tvg-logo="https://i.imgur.com/9onSfMi.png" tvg-country="MX" tvg-language="spa" group-title="Sports",Sky Sports 1 (1080p)
+http://45.228.234.9:8000/play/a06b/index.m3u8
+#EXTINF:-1 tvg-id="TigoSportsHD" tvg-name="Tigo Sports HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Tigo_Sports_2025.png/960px-Tigo_Sports_2025.png" tvg-country="MX" tvg-language="spa" group-title="",Tigo Sports HD
+http://45.5.118.139:8000/play/a02v/index.m3u8
+#EXTINF:-1 tvg-id="TNTSports.cl" tvg-name="TNT Sports (480p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/TNT_Sports_2021_logo.svg/960px-TNT_Sports_2021_logo.svg.png" tvg-country="MX" tvg-language="spa" group-title="Sports",TNT Sports (480p)
+http://205.235.6.29:8000/play/a0xa/index.m3u8
+#EXTINF:-1 tvg-id="TNTSports.ar" tvg-name="TNT Sports (576p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/TNT_Sports_2021_logo.svg/960px-TNT_Sports_2021_logo.svg.png" tvg-country="MX" tvg-language="spa" group-title="Sports",TNT Sports (576p)
+http://181.78.79.131:8000/play/a0mo
+#EXTINF:-1 tvg-id="TNTSportsPremium.cl" tvg-name="TNT Sports Premium (1080p)" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/TNT_Sports_Premium_%28Argentina%29.png/960px-TNT_Sports_Premium_%28Argentina%29.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-country="MX" tvg-language="spa" group-title="Sports",TNT Sports Premium (1080p)
+http://181.78.79.131:8000/play/a0q9
+#EXTINF:-1 tvg-id="TurfMovil.cl" tvg-name="Turf Movil (720p)" tvg-logo="https://i.imgur.com/TwIe4lK.png" tvg-country="MX" tvg-language="spa" group-title="Sports",Turf Movil (720p)
+https://tvturf4.janus.cl/playlist/stream.m3u8?d=w&id=
+#EXTINF:-1 tvg-id="TyCSports.ar" tvg-name="TyC Sports (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TyC_Sports_logo.svg/960px-TyC_Sports_logo.svg.png" tvg-country="MX" tvg-language="spa" group-title="Sports",TyC Sports (1080p)
+https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8
+#EXTINF:-1 tvg-id="TyCSportsUSA.ar" tvg-name="TyC Sports USA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TyC_Sports_logo.svg/960px-TyC_Sports_logo.svg.png" tvg-country="MX" tvg-language="spa" group-title="Sports",TyC Sports USA
+http://45.170.130.224:8000/play/a020/index.m3u8
+#EXTINF:-1 tvg-id="WinPlusFutbol.co" tvg-name="Win+ Futbol (1080p)" tvg-logo="https://i.imgur.com/0UN87vB.png" tvg-country="MX" tvg-language="spa" group-title="Sports",Win+ Futbol (1080p)
+http://190.61.42.218:9000/play/a01s/index.m3u8
+#EXTINF:-1 tvg-id="WorldPokerTour.us" tvg-name="World Poker Tour (1080p)" tvg-logo="https://i.imgur.com/98kLMjj.png" tvg-country="MX" tvg-language="spa" group-title="Sports",World Poker Tour (1080p)
+https://amg00218-wptenterprisesi-worldpokertour-xumo-us.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="ESPNHD" tvg-name="ESPN HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" tvg-country="MX" tvg-language="spa" group-title="",ESPN HD
+http://45.5.118.139:8000/play/a06x/index.m3u8
+#EXTINF:-1 tvg-id="ESPNHD" tvg-name="ESPN HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" tvg-country="MX" tvg-language="spa" group-title="",ESPN HD
+http://181.225.96.98:8000/play/a06g/index.m3u8
+#EXTINF:-1 tvg-id="ESPN2HD" tvg-name="ESPN 2 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" tvg-country="MX" tvg-language="spa" group-title="",ESPN 2 HD
+http://45.5.118.139:8000/play/a06y/index.m3u8
+#EXTINF:-1 tvg-id="ESPN2HD" tvg-name="ESPN 2 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" tvg-country="MX" tvg-language="spa" group-title="",ESPN 2 HD
+http://181.225.96.98:8000/play/a06l/index.m3u8
+#EXTINF:-1 tvg-id="ESPN3HD" tvg-name="ESPN 3 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" tvg-country="MX" tvg-language="spa" group-title="",ESPN 3 HD
+http://45.5.118.139:8000/play/a06w/index.m3u8
+#EXTINF:-1 tvg-id="ESPN3HD" tvg-name="ESPN 3 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" tvg-country="MX" tvg-language="spa" group-title="",ESPN 3 HD
+http://181.225.96.98:8000/play/a06e/index.m3u8
+#EXTINF:-1 tvg-id="ESPN4HD" tvg-name="ESPN 4 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" tvg-country="MX" tvg-language="spa" group-title="",ESPN 4 HD
+http://45.5.118.139:8000/play/a06s/index.m3u8
+#EXTINF:-1 tvg-id="ESPN4HD" tvg-name="ESPN 4 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" tvg-country="MX" tvg-language="spa" group-title="",ESPN 4 HD
+http://181.225.96.98:8000/play/a075/index.m3u8
+#EXTINF:-1 tvg-id="ESPN5HD" tvg-name="ESPN 5 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" tvg-country="MX" tvg-language="spa" group-title="",ESPN 5 HD
+http://45.5.118.139:8000/play/a06q/index.m3u8
+#EXTINF:-1 tvg-id="ESPN5HD" tvg-name="ESPN 5 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" tvg-country="MX" tvg-language="spa" group-title="",ESPN 5 HD
+http://181.225.96.98:8000/play/a069/index.m3u8
+#EXTINF:-1 tvg-id="ESPN6HD" tvg-name="ESPN 6 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" tvg-country="MX" tvg-language="spa" group-title="",ESPN 6 HD
+http://45.5.118.139:8000/play/a0kj/index.m3u8
+#EXTINF:-1 tvg-id="ESPN6HD" tvg-name="ESPN 6 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" tvg-country="MX" tvg-language="spa" group-title="",ESPN 6 HD
+http://181.225.96.98:8000/play/a062/index.m3u8

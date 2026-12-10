@@ -1,0 +1,99 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="3ABNPraiseHimMusicNetwork.us" tvg-name="3ABN Praise Him Music Network (720p)" tvg-logo="https://i.imgur.com/iBcqT8L.png" tvg-country="MX" tvg-language="spa" group-title="Music",3ABN Praise Him Music Network (720p)
+https://3abn.bozztv.com/3abn1/PraiseHim/smil:PraiseHim.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="AntenaUnoRadiovideo.ec" tvg-name="Antena Uno Radiovideo (360p)" tvg-logo="https://i.imgur.com/PCN6iZJ.png" tvg-country="MX" tvg-language="spa" group-title="Undefined",Antena Uno Radiovideo (360p)
+https://tvdatta.com:3578/live/antenaunolive.m3u8
+#EXTINF:-1 tvg-id="Bandamax.mx" tvg-name="Bandamax (1080p)" tvg-logo="https://i.imgur.com/4DfnOTA.png" tvg-country="MX" tvg-language="spa" group-title="Music",Bandamax (1080p)
+https://streaming.onnethn.com/Bandamax/index.m3u8
+#EXTINF:-1 tvg-id="BANDAMX" tvg-name="BANDAMX" tvg-logo="https://i.imgur.com/4DfnOTA.png" tvg-country="MX" tvg-language="spa" group-title="",BANDAMX
+http://45.5.118.139:8000/play/a05r/index.m3u8
+#EXTINF:-1 tvg-id="CHTV.hn" tvg-name="CHTV (480p)" tvg-logo="https://i.imgur.com/QLQgwc6.png" tvg-country="MX" tvg-language="spa" group-title="General",CHTV (480p)
+https://viewhn.com/chtv/live/playlist.m3u8
+#EXTINF:-1 tvg-id="ClaroMusicaTV.co" tvg-name="Claro Musica TV (1080p)" tvg-logo="https://i.imgur.com/vrSFUwv.png" tvg-country="MX" tvg-language="spa" group-title="Music",Claro Musica TV (1080p)
+http://45.171.64.30:6060/play/a010
+#EXTINF:-1 tvg-id="FIBERLINKBANDAMAXHD" tvg-name="FIBERLINK - BANDAMAX HD" tvg-logo="https://i.imgur.com/4DfnOTA.png" tvg-country="MX" tvg-language="spa" group-title="",FIBERLINK - BANDAMAX HD
+http://181.225.190.242:8000/play/a00c
+#EXTINF:-1 tvg-id="FIBERLINKHTVSD" tvg-name="FIBERLINK - HTV SD" tvg-logo="https://i.imgur.com/CwQmZm7.jpeg" tvg-country="MX" tvg-language="spa" group-title="",FIBERLINK - HTV SD
+http://181.225.190.242:8000/play/a025
+#EXTINF:-1 tvg-id="FIBERLINKMIMUSICAPOPULARHD" tvg-name="FIBERLINK - MIMUSICA POPULAR HD" tvg-logo="https://i.imgur.com/auW6Ve1.png" tvg-country="MX" tvg-language="spa" group-title="",FIBERLINK - MIMUSICA POPULAR HD
+http://181.225.190.242:8000/play/a02d
+#EXTINF:-1 tvg-id="FIBERLINKMIMUSICAREGGAETONHD" tvg-name="FIBERLINK - MIMUSICA REGGAETON HD" tvg-logo="https://i.imgur.com/MMb9u4u.png" tvg-country="MX" tvg-language="spa" group-title="",FIBERLINK - MIMUSICA REGGAETON HD
+http://181.225.190.242:8000/play/a02e
+#EXTINF:-1 tvg-id="FIBERLINKMIMUSICAROMANTICAHD" tvg-name="FIBERLINK - MIMUSICA ROMANTICA HD" tvg-logo="https://i.imgur.com/eIaRv0U.png" tvg-country="MX" tvg-language="spa" group-title="",FIBERLINK - MIMUSICA ROMANTICA HD
+http://181.225.190.242:8000/play/a02f
+#EXTINF:-1 tvg-id="FIBERLINKMIMUSICASALSAHD" tvg-name="FIBERLINK - MIMUSICA SALSA HD" tvg-logo="https://i.imgur.com/sT91t83.png" tvg-country="MX" tvg-language="spa" group-title="",FIBERLINK - MIMUSICA SALSA HD
+http://181.225.190.242:8000/play/a02g
+#EXTINF:-1 tvg-id="FIBERLINKMTVSD" tvg-name="FIBERLINK - MTV SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png" tvg-country="MX" tvg-language="spa" group-title="",FIBERLINK - MTV SD
+http://181.225.190.242:8000/play/a02h
+#EXTINF:-1 tvg-id="FIBERLINKTELEHITHD" tvg-name="FIBERLINK - TELEHIT HD" tvg-logo="https://i.imgur.com/NVxHxJn.png" tvg-country="MX" tvg-language="spa" group-title="",FIBERLINK - TELEHIT HD
+http://181.225.190.242:8000/play/a035
+#EXTINF:-1 tvg-id="FIBERLINKTELEHITMUSICAHD" tvg-name="FIBERLINK - TELEHIT MUSICA HD" tvg-logo="https://i.imgur.com/CofYjWh.png" tvg-country="MX" tvg-language="spa" group-title="",FIBERLINK - TELEHIT MUSICA HD
+http://181.225.190.242:8000/play/a036
+#EXTINF:-1 tvg-id="HTV.us" tvg-name="HTV (1080p)" tvg-logo="https://i.imgur.com/NlKFNHS.png" tvg-country="MX" tvg-language="spa" group-title="Music",HTV (1080p)
+http://45.134.141.161:2200/ARG/HTV/index.m3u8
+#EXTINF:-1 tvg-id="KpopMix.ar" tvg-name="Kpop Mix (720p)" tvg-logo="https://tvomix.com/Logos/Kpopmix.png" tvg-country="MX" tvg-language="spa" group-title="Undefined",Kpop Mix (720p)
+https://cloud.tvomix.com/KPOPMIX/index.m3u8
+#EXTINF:-1 tvg-id="MasMusicaFM.co" tvg-name="MasMusica FM (720p)" tvg-logo="https://i.imgur.com/tCg7owd.png" tvg-country="MX" tvg-language="spa" group-title="Music",MasMusica FM (720p)
+https://movil.ejeserver.com/live/masmusica.m3u8
+#EXTINF:-1 tvg-id="MasterVideo.pr" tvg-name="Master Video (720p)" tvg-logo="https://i.imgur.com/0jj9Vx0.png" tvg-country="MX" tvg-language="spa" group-title="Religious",Master Video (720p)
+https://eco.streams.ovh:8081/mastervideotv/index.m3u8
+#EXTINF:-1 tvg-id="MEMORIASPOP" tvg-name="MEMORIAS POP" tvg-logo="https://i.imgur.com/auW6Ve1.png" tvg-country="MX" tvg-language="spa" group-title="",MEMORIAS POP
+http://181.225.96.99:8000/play/a023/index.m3u8
+#EXTINF:-1 tvg-id="MEMORIASSALSA" tvg-name="MEMORIAS SALSA" tvg-logo="https://i.imgur.com/sT91t83.png" tvg-country="MX" tvg-language="spa" group-title="",MEMORIAS SALSA
+http://181.225.96.99:8000/play/a024/index.m3u8
+#EXTINF:-1 tvg-id="MiMusicaHits.us" tvg-name="Mi Musica Hits (720p)" tvg-logo="https://i.imgur.com/z9MlLFL.png" tvg-country="MX" tvg-language="spa" group-title="Music",Mi Musica Hits (720p)
+http://38.188.186.47:4000/play/a04n/index.m3u8
+#EXTINF:-1 tvg-id="MiMusicaPopular.us" tvg-name="Mi Musica Popular (1080p)" tvg-logo="https://i.imgur.com/auW6Ve1.png" tvg-country="MX" tvg-language="spa" group-title="Music",Mi Musica Popular (1080p)
+http://45.226.205.96:48000/play/a0f8/index.m3u8
+#EXTINF:-1 tvg-id="MiMusicaReggaeton.us" tvg-name="Mi Musica Reggaeton (1080p)" tvg-logo="https://i.imgur.com/MMb9u4u.png" tvg-country="MX" tvg-language="spa" group-title="Music",Mi Musica Reggaeton (1080p)
+http://181.78.12.119:16123/play/ch53/index.m3u8
+#EXTINF:-1 tvg-id="MiMusicaRomantica.us" tvg-name="Mi Musica Romantica (1080p)" tvg-logo="https://i.imgur.com/eIaRv0U.png" tvg-country="MX" tvg-language="spa" group-title="Music",Mi Musica Romantica (1080p)
+http://181.78.12.119:16123/play/ch54/index.m3u8
+#EXTINF:-1 tvg-id="MiMusicaSalsa.us" tvg-name="Mi Musica Salsa (1080p)" tvg-logo="https://i.imgur.com/sT91t83.png" tvg-country="MX" tvg-language="spa" group-title="Music",Mi Musica Salsa (1080p)
+http://38.134.250.110:8000/play/a02m/index.m3u8
+#EXTINF:-1 tvg-id="MTVBiggestPop.us" tvg-name="MTV Biggest Pop (1080p)" tvg-logo="https://images.pluto.tv/channels/6047fbdbbb776a0007e7f2ff/colorLogoPNG.png" tvg-country="MX" tvg-language="spa" group-title="Music",MTV Biggest Pop (1080p)
+https://jmp2.uk/plu-5d14fd1a252d35decbc4080c.m3u8
+#EXTINF:-1 tvg-id="MTVCatfish.us" tvg-name="MTV Catfish (720p)" tvg-logo="https://images.pluto.tv/channels/64f8a2a23a0d700008a6ed7b/colorLogoPNG.png" tvg-country="MX" tvg-language="spa" group-title="Entertainment",MTV Catfish (720p)
+https://jmp2.uk/plu-625461ef01f27a0007976ad1.m3u8
+#EXTINF:-1 tvg-id="MTVClassic.us" tvg-name="MTV Classic (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/MTV_Classic_US.svg/960px-MTV_Classic_US.svg.png" tvg-country="MX" tvg-language="spa" group-title="Music",MTV Classic (720p)
+https://jmp2.uk/plu-654100b4bdf3cf0008aa49c7.m3u8
+#EXTINF:-1 tvg-id="MTVConMiEx.us" tvg-name="MTV Con Mi Ex" tvg-logo="https://images.pluto.tv/channels/638693db857364000781b471/colorLogoPNG.png" tvg-country="MX" tvg-language="spa" group-title="Entertainment",MTV Con Mi Ex
+https://jmp2.uk/plu-638693db857364000781b471.m3u8
+#EXTINF:-1 tvg-id="MTVDating.us" tvg-name="MTV Dating (720p)" tvg-logo="https://images.pluto.tv/channels/6851bb3426beced4f2f67ee6/colorLogoPNG_1750686926779.png" tvg-country="MX" tvg-language="spa" group-title="Series",MTV Dating (720p)
+https://jmp2.uk/plu-6851b909954170e0128bc71d.m3u8
+#EXTINF:-1 tvg-id="MTVDrag.us" tvg-name="MTV Drag" tvg-logo="https://images.pluto.tv/channels/645111f1d8436e00081bb2bd/colorLogoPNG.png" tvg-country="MX" tvg-language="spa" group-title="Entertainment",MTV Drag
+https://jmp2.uk/plu-645111f1d8436e00081bb2bd.m3u8
+#EXTINF:-1 tvg-id="MTVenEspanol.us" tvg-name="MTV en Espanol" tvg-logo="https://i.imgur.com/vQWWfyW.png" tvg-country="MX" tvg-language="spa" group-title="Entertainment",MTV en Espanol
+https://jmp2.uk/plu-5cf96d351652631e36d4331f.m3u8
+#EXTINF:-1 tvg-id="MTVFlowLatino.us" tvg-name="MTV Flow Latino (720p)" tvg-logo="https://images.pluto.tv/channels/62b218fc511d4b00070ddc0c/colorLogoPNG.png" tvg-country="MX" tvg-language="spa" group-title="Music",MTV Flow Latino (720p)
+https://jmp2.uk/plu-62b218fc511d4b00070ddc0c.m3u8
+#EXTINF:-1 tvg-id="MTVHD" tvg-name="MTV HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png" tvg-country="MX" tvg-language="spa" group-title="",MTV HD
+http://181.225.96.99:8000/play/a06f/index.m3u8
+#EXTINF:-1 tvg-id="MTVPlutoTV.us" tvg-name="MTV Pluto TV (720p)" tvg-logo="https://images.pluto.tv/channels/5fab088b3279760007d4e4fd/colorLogoPNG_1764875981566.png" tvg-country="MX" tvg-language="spa" group-title="Entertainment",MTV Pluto TV (720p)
+https://jmp2.uk/plu-5fab088b3279760007d4e4fd.m3u8
+#EXTINF:-1 tvg-id="MTVReality.us" tvg-name="MTV Reality (720p)" tvg-logo="https://images.pluto.tv/channels/6493f4f566e485000853d640/colorLogoPNG.png" tvg-country="MX" tvg-language="spa" group-title="Entertainment",MTV Reality (720p)
+https://jmp2.uk/plu-5de91b7ea86ee60009d89e75.m3u8
+#EXTINF:-1 tvg-id="MTVRidiculousness.us" tvg-name="MTV Ridiculousness (720p)" tvg-logo="https://images.pluto.tv/channels/68641eb4852dfe78698c3390/colorLogoPNG_1751392300412.png" tvg-country="MX" tvg-language="spa" group-title="Entertainment",MTV Ridiculousness (720p)
+https://jmp2.uk/plu-5e98a911c881310007d7aae2.m3u8
+#EXTINF:-1 tvg-id="MTVRocks.us" tvg-name="MTV Rocks" tvg-logo="https://images.pluto.tv/channels/66a01e07d2d50d0008100d6a/colorLogoPNG.png" tvg-country="MX" tvg-language="spa" group-title="Entertainment",MTV Rocks
+https://jmp2.uk/plu-66a01b52a4ee27000808ea36.m3u8
+#EXTINF:-1 tvg-id="MTVTeenMom.us" tvg-name="MTV Teen Mom (720p)" tvg-logo="https://images.pluto.tv/channels/620fd9f4afb9a80007a9c6d5/colorLogoPNG.png" tvg-country="MX" tvg-language="spa" group-title="Series",MTV Teen Mom (720p)
+https://jmp2.uk/plu-620fd9f4afb9a80007a9c6d5.m3u8
+#EXTINF:-1 tvg-id="PenielMusical.gt" tvg-name="Peniel Musical (480p)" tvg-logo="https://i.imgur.com/IFQbGEf.png" tvg-country="MX" tvg-language="spa" group-title="Religious",Peniel Musical (480p)
+https://s.emisoras.tv:8081/penielmusical/index.m3u8
+#EXTINF:-1 tvg-id="PopcornCentral.mx" tvg-name="Popcorn Central (1080p)" tvg-logo="https://i.imgur.com/ULGVjyC.png" tvg-country="MX" tvg-language="spa" group-title="Movies",Popcorn Central (1080p)
+https://oly-ftvpc.otteravision.com/oly/ftvpc/ftvpc.m3u8
+#EXTINF:-1 tvg-id="RadioPopularTV.cl" tvg-name="Radio Popular TV" tvg-logo="https://i.imgur.com/71U0wTN.png" tvg-country="MX" tvg-language="spa" group-title="Undefined",Radio Popular TV
+https://tv.arkeo.cl:19360/8052/8052.m3u8
+#EXTINF:-1 tvg-id="RetromusicaTelevision.cl" tvg-name="Retromusica Television (720p)" tvg-logo="https://cdn.m3u.cl/logo/1765_Retromusica_Television.png" tvg-country="MX" tvg-language="spa" group-title="Music",Retromusica Television (720p)
+https://vdochile.com:3864/stream/play.m3u8
+#EXTINF:-1 tvg-id="SalsaGordaTelevision.co" tvg-name="Salsa Gorda Television (1080p)" tvg-logo="https://i.imgur.com/3IhYd7G.jpg" tvg-country="MX" tvg-language="spa" group-title="Music",Salsa Gorda Television (1080p)
+https://stmv1.voxtvhd.com.br/salsagorda/salsagorda/playlist.m3u8
+#EXTINF:-1 tvg-id="SUMtvLatino.us" tvg-name="SUMtv Latino (1080p)" tvg-logo="https://i.imgur.com/ZObFN8Z.png" tvg-country="MX" tvg-language="spa" group-title="Religious",SUMtv Latino (1080p)
+https://bozztv.com/uni10rtmp/ssstv2-cdn/smil:ssstv2web.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="SupermusicaTV.co" tvg-name="Supermusica TV (720p)" tvg-logo="https://i.imgur.com/MiVs42N.jpeg" tvg-country="MX" tvg-language="spa" group-title="Music",Supermusica TV (720p)
+https://backupmaxmedia.hvmultiplay.com/hls/stream4/supermusica.m3u8
+#EXTINF:-1 tvg-id="TeleHit.mx" tvg-name="TeleHit (1080p)" tvg-logo="https://i.imgur.com/NVxHxJn.png" tvg-country="MX" tvg-language="spa" group-title="Music",TeleHit (1080p)
+http://186.148.196.100:8000/play/a01s
+#EXTINF:-1 tvg-id="VintageMusic.cr" tvg-name="Vintage Music (720p)" tvg-logo="https://i.imgur.com/KImqYnN.jpeg" tvg-country="MX" tvg-language="spa" group-title="Music",Vintage Music (720p)
+https://59ef525c24caa.streamlock.net/vmtv/tvvintage/playlist.m3u8
